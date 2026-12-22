@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f7f1">
+  <meta name="description" content="Acompanhe suas refeições, estimativas calóricas e progresso diário.">
+  <title>Prato em Dia — acompanhamento diário</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="nutrition.js" defer></script>
+  <script src="storage.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <a class="brand" href="#/dashboard" aria-label="Prato em Dia, início">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>prato<span class="brand-muted">em dia</span></span>
+      </a>
+      <time id="today-date" class="today-date"></time>
+    </header>
+
+    <main id="app-content" class="app-content" tabindex="-1" aria-live="polite"></main>
+
+    <div id="app-toast" class="app-toast" role="status" aria-live="polite" hidden></div>
+
+    <nav class="bottom-nav" aria-label="Navegação principal">
+      <a href="#/dashboard" data-route="dashboard">
+        <span class="nav-icon" aria-hidden="true">⌂</span><span>Início</span>
+      </a>
+      <a href="#/register" data-route="register">
+        <span class="nav-icon nav-plus" aria-hidden="true">＋</span><span>Registrar</span>
+      </a>
+      <a href="#/progress" data-route="progress">
+        <span class="nav-icon" aria-hidden="true">◷</span><span>Progresso</span>
+      </a>
+      <a href="#/profile" data-route="profile">
+        <span class="nav-icon" aria-hidden="true">○</span><span>Perfil</span>
+      </a>
+    </nav>
+  </div>
+</body>
+</html>
